@@ -8,20 +8,6 @@ Unlike rule-based approaches that rely on a single signal, Sherlock continuously
 
 ---
 
-## Dashboard
-
-> *(Replace these placeholders with screenshots after uploading them to the `docs/` folder.)*
-
-### Main Dashboard
-
-![Dashboard](docs/dashboard.png)
-
-### Bayesian Confidence Dashboard
-
-![Confidence](docs/confidence.png)
-
----
-
 # Why Sherlock?
 
 The Sherlock Challenge emphasizes building systems that are robust, explainable, uncertainty-aware, and capable of learning from experience.

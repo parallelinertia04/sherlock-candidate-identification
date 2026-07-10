@@ -1,0 +1,22 @@
+# Core
+numpy>=1.26
+pydantic>=2.7
+python-dotenv>=1.0
+
+# API / Web
+fastapi>=0.115
+
+uvicorn[standard]>=0.30
+
+Flask==3.1.1
+
+# Fuzzy Matching
+rapidfuzz>=3.9
+
+# Visualization / Testing
+matplotlib>=3.8
+pytest>=8.0
+
+# Optional (only if you use it)
+pandas>=2.2
+rich>=13.7

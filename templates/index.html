@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Sherlock Candidate Identification</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+    
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>      
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <h1>🕵️ Sherlock Candidate Identification</h1>
+
+        <p>
+            Research-backed Bayesian Candidate Identification Engine
+        </p>
+
+    </header>
+
+    <section class="controls">
+
+        <label>Scenario</label>
+
+        <select id="scenario">
+
+            <option value="normal">Normal Meeting</option>
+
+            <option value="wrong_metadata">Wrong Metadata</option>
+
+            <option value="missing_metadata">Missing Metadata</option>
+
+            <option value="candidate_renamed">Candidate Renamed</option>
+
+            <option value="silent_observer">Silent Observer</option>
+
+            <option value="conflicting_evidence">Conflicting Evidence</option>
+
+            <option value="ambiguous_candidates">Ambiguous Candidates</option>
+
+            <option value="screen_share_only">Screen Share Only</option>
+
+            <option value="missing_transcript">Missing Transcript</option>
+
+        </select>
+
+        <button onclick="runSherlock()">
+
+            ▶ Run Analysis
+
+        </button>
+
+    </section>
+    
+    <div class="summary-grid">
+
+    <div class="summary-card">
+
+        <div class="summary-title">
+
+            👤 Candidate
+
+        </div>
+
+        <div
+            id="summaryCandidate"
+            class="summary-value">
+
+            --
+
+        </div>
+
+    </div>
+
+    <div class="summary-card">
+
+        <div class="summary-title">
+
+            📊 Confidence
+
+        </div>
+
+        <div
+            id="summaryConfidence"
+            class="summary-value">
+
+            --
+
+        </div>
+
+    </div>
+
+    <div class="summary-card">
+
+        <div class="summary-title">
+
+            🧠 Evidence
+
+        </div>
+
+        <div
+            id="summaryEvidence"
+            class="summary-value">
+
+            --
+
+        </div>
+
+    </div>
+
+    <div class="summary-card">
+
+        <div class="summary-title">
+
+            ⚠ Conflict
+
+        </div>
+
+        <div
+            id="summaryConflict"
+            class="summary-value">
+
+            --
+
+        </div>
+
+    </div> 
+    </div>
+
+    <div class="dashboard">
+
+        <div class="panel" id="decisionPanel">
+
+            <h2>Decision</h2>
+
+            <div id="decisionContent">
+
+                Waiting...
+
+            </div>
+
+        </div>
+
+        <div class="panel" id="confidencePanel">
+
+            <h2>Confidence</h2>
+
+            <div id="confidenceContent">
+
+                Waiting...
+
+            </div>
+
+        </div>
+
+        <div class="panel full">
+
+            <h2>Evidence</h2>
+
+            <div id="evidenceContent">
+
+                Waiting...
+
+            </div>
+
+        </div>
+
+        <div class="panel full">
+
+            <h2>Confidence Evolution</h2>
+
+            <div id="timelineContent">
+
+                Waiting...
+
+            </div>
+
+        </div>
+
+        <div class="panel">
+
+            <h2>Conflict Detection</h2>
+
+            <div id="conflictContent">
+
+                Waiting...
+
+            </div>
+
+        </div>
+
+        <div class="panel">
+
+            <h2>Learning</h2>
+
+            <div id="learningContent">
+
+                Waiting...
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+
+</body>
+
+</html>

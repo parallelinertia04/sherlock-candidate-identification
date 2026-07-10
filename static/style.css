@@ -1,0 +1,652 @@
+/* ----------------------------- */
+/* Global                        */
+/* ----------------------------- */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Segoe UI,Arial,sans-serif;
+
+    background:#0f172a;
+
+    color:#e2e8f0;
+
+    min-height:100vh;
+
+}
+
+
+/* ----------------------------- */
+/* Main Container                */
+/* ----------------------------- */
+
+.container{
+
+    width:95%;
+
+    max-width:1500px;
+
+    margin:40px auto;
+
+}
+
+
+/* ----------------------------- */
+/* Header                        */
+/* ----------------------------- */
+
+header{
+
+    margin-bottom:30px;
+
+}
+
+header h1{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    color:white;
+
+    margin-bottom:10px;
+
+}
+
+header p{
+
+    color:#94a3b8;
+
+    font-size:18px;
+
+}
+
+
+/* ----------------------------- */
+/* Controls                      */
+/* ----------------------------- */
+
+.controls{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:20px;
+
+    margin-bottom:25px;
+
+    border-radius:15px;
+
+    background:rgba(30,41,59,.55);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.controls label{
+
+    font-weight:bold;
+
+    color:#cbd5e1;
+
+}
+
+.controls select{
+
+    background:#1e293b;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    padding:12px;
+
+    min-width:230px;
+
+    font-size:15px;
+
+}
+
+.controls button{
+
+    background:#3b82f6;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    padding:12px 28px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    transition:.25s;
+
+}
+
+.controls button:hover{
+
+    background:#2563eb;
+
+    transform:translateY(-2px);
+
+}
+
+
+/* ----------------------------- */
+/* Dashboard Grid                */
+/* ----------------------------- */
+
+.dashboard{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:22px;
+
+}
+
+
+/* ----------------------------- */
+/* Panels                        */
+/* ----------------------------- */
+
+.panel{
+
+    background:rgba(30,41,59,.65);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:18px;
+
+    border:1px solid rgba(255,255,255,.06);
+
+    padding:24px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+
+    transition:.3s;
+
+}
+
+.panel:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 15px 35px rgba(59,130,246,.15);
+
+}
+
+.panel.full{
+
+    grid-column:1 / span 2;
+
+}
+
+.panel h2{
+
+    color:white;
+
+    margin-bottom:18px;
+
+    font-size:24px;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+    padding-bottom:10px;
+
+}
+
+
+/* ----------------------------- */
+/* Cards                         */
+/* ----------------------------- */
+
+.card{
+
+    background:#1e293b;
+
+    border-radius:12px;
+
+    padding:18px;
+
+    margin-top:12px;
+
+    border-left:5px solid #3b82f6;
+
+}
+
+.card p{
+
+    margin:10px 0;
+
+    font-size:16px;
+
+}
+
+
+/* ----------------------------- */
+/* Badges                        */
+/* ----------------------------- */
+
+.badge{
+
+    display:inline-block;
+
+    padding:8px 16px;
+
+    border-radius:20px;
+
+    font-weight:bold;
+
+    margin-top:10px;
+
+}
+
+.confirmed{
+
+    background:#16a34a;
+
+    color:white;
+
+}
+
+.likely{
+
+    background:#ca8a04;
+
+    color:white;
+
+}
+
+.uncertain{
+
+    background:#ea580c;
+
+    color:white;
+
+}
+
+.rejected{
+
+    background:#dc2626;
+
+    color:white;
+
+}
+
+
+/* ----------------------------- */
+/* Progress Bar                  */
+/* ----------------------------- */
+
+.progress{
+
+    width:100%;
+
+    height:18px;
+
+    background:#334155;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    margin-top:15px;
+
+}
+
+.progress-fill{
+
+    height:100%;
+
+    background:#22c55e;
+
+    transition:width .8s;
+
+}
+
+
+/* ----------------------------- */
+/* Evidence Grid                 */
+/* ----------------------------- */
+
+.evidence-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+
+    gap:18px;
+
+}
+
+.evidence-card{
+
+    background:#1e293b;
+
+    border-radius:12px;
+
+    padding:18px;
+
+    transition:.3s;
+
+    border-left:5px solid #22c55e;
+
+}
+
+.evidence-card:hover{
+
+    transform:scale(1.02);
+
+}
+
+.evidence-card h3{
+
+    color:white;
+
+    margin-bottom:10px;
+
+}
+
+.evidence-card p{
+
+    color:#cbd5e1;
+
+}
+
+
+/* ----------------------------- */
+/* Timeline                      */
+/* ----------------------------- */
+
+.timeline-item{
+
+    background:#1e293b;
+
+    margin-top:15px;
+
+    border-radius:10px;
+
+    padding:15px;
+
+}
+
+.timeline-item strong{
+
+    color:white;
+
+}
+
+
+/* ----------------------------- */
+/* Table                         */
+/* ----------------------------- */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:15px;
+
+}
+
+th{
+
+    background:#1e293b;
+
+    color:white;
+
+}
+
+td,th{
+
+    border:1px solid #334155;
+
+    padding:12px;
+
+    text-align:center;
+
+}
+
+
+/* ----------------------------- */
+/* Scrollbar                     */
+/* ----------------------------- */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#475569;
+
+    border-radius:10px;
+
+}
+
+
+/* ----------------------------- */
+/* Responsive                    */
+/* ----------------------------- */
+
+@media(max-width:1000px){
+
+.dashboard{
+
+grid-template-columns:1fr;
+
+}
+
+.panel.full{
+
+grid-column:1;
+
+}
+
+.controls{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+}
+
+.controls select{
+
+width:100%;
+
+}
+
+}
+/*======================================
+Summary Cards
+======================================*/
+
+.summary-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:20px;
+
+    margin-bottom:25px;
+
+}
+
+.summary-card{
+
+    background:rgba(30,41,59,.70);
+
+    border-radius:18px;
+
+    padding:25px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+
+    transition:.25s;
+
+    border:1px solid rgba(255,255,255,.05);
+
+}
+
+.summary-card:hover{
+
+    transform:translateY(-4px);
+
+    border-color:#3b82f6;
+
+}
+
+.summary-title{
+
+    color:#94a3b8;
+
+    font-size:15px;
+
+}
+
+.summary-value{
+
+    font-size:34px;
+
+    color:white;
+
+    margin-top:15px;
+
+    font-weight:bold;
+
+}
+
+@media(max-width:1000px){
+
+.summary-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:650px){
+
+.summary-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/*=========================
+Circular Gauge
+=========================*/
+
+.gauge-container{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:20px;
+
+}
+
+.gauge{
+
+position:relative;
+
+width:220px;
+
+height:220px;
+
+}
+
+.gauge svg{
+
+transform:rotate(-90deg);
+
+}
+
+.gauge circle{
+
+fill:none;
+
+stroke-width:14;
+
+}
+
+.gauge-bg{
+
+    fill:none;
+
+    stroke:#334155;
+
+    stroke-width:14;
+
+}
+
+.gauge-progress{
+
+    fill:none;
+
+    stroke-width:14;
+
+    stroke-linecap:round;
+
+    transition:stroke 0.4s ease;
+
+}
+
+.gauge-text{
+
+position:absolute;
+
+top:50%;
+
+left:50%;
+
+transform:translate(-50%,-50%);
+
+text-align:center;
+
+}
+
+.gauge-text h1{
+
+font-size:48px;
+
+margin:0;
+
+}
+
+.gauge-text p{
+
+color:#94a3b8;
+
+margin-top:8px;
+
+}
